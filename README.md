@@ -68,7 +68,7 @@ A rating difference larger than 400 points is counted as 400, as FIDE requires. 
 
 **Performance rating.** `perf` uses FIDE's method: average opponent rating plus `dp`, looked up from the official FIDE table using the percentage score rounded to two decimals. Worked example: 5/7 against an average of 1650 is p = 0.71, dp = +158, performance 1808. In the session above, 3/5 (p = 0.60, dp = +72) against an average of 1688 gives 1760.
 
-If you want to understand the formula behind each number, from expected score to why K drops as you improve, ChessMoveCalc has a plain-language walkthrough of [how Elo ratings are calculated](https://chessmovecalc.com/blog/chess-elo-explained/) with worked examples. I built ChessMoveCalc, and this CLI is the offline companion I use for my own games.
+If you want to understand the formula behind each number, from expected score to why K drops as you improve, [ChessMoveCalc](https://chessmovecalc.com/blog/chess-elo-explained/) has a plain-language walkthrough of how Elo ratings are calculated, with worked examples. I built ChessMoveCalc, and this CLI is the offline companion I use for my own games.
 
 ### Limitations
 
